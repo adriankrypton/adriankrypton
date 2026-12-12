@@ -16,5 +16,5 @@ Schau dich um, bring dich ein oder lass dich inspirieren.
 
 ---
 
-**Kontakt** — Issues, Pull Requests oder Discord `1fachsolo`.
+**Kontakt** — Issues, Pull Requests oder Discord `adriankrypton`.
 In der Nähe von Heilbronn? Lass uns einen Kaffee trinken.
