@@ -1,57 +1,41 @@
-# Hi, ich bin Adrian 👋  
-Willkommen auf meinem GitHub! Ich arbeite leidenschaftlich gern an Projekten, die von allen genutzt und geschätzt werden können. Schau dich gerne um, bring dich ein oder lass dich einfach inspirieren.
+# Adrian
+
+Heilbronn · Web & Netzwerke
+
+Ich baue gern Dinge, die von allen genutzt und geschätzt werden können.
+Schau dich um, bring dich ein oder lass dich inspirieren.
 
 ---
 
-## 🔧 Technologien & Tools, die ich liebe und lerne  
-- Next.js  
-- JavaScript  
-- React  
-- Node.js  
-- TypeScript  
-- Svelte
+### Stack
+
+**Svelte** · **TYPO3** · **Astro**
+
+### Sprachen
+
+- Deutsch — Muttersprache
+- Englisch — fließend
+- Russisch — Grundkenntnisse
+
+### Online über
+
+- Zuhause — Deutsche GigaNetz
+- Unterwegs — Telekom
+
+### Musik zum Coden
+
+Paul Kalkbrenner · Rüfüs du Sol · Armin van Buuren · Muse
+
+### Abseits vom Code
+
+**Skifahren**, am liebsten in Tirol und Südtirol. Der beste Ausgleich zur Bildschirmzeit.
+
+**Netzwerke**: Ich bilde mich laufend in Telekommunikation weiter und probiere Ubiquiti-Hardware in Heim- und Büronetzwerken aus.
 
 ---
 
-## 🏙️ Heimatort  
-Ich lebe in Heilbronn, Deutschland. Falls du mal in der Nähe bist – lass uns gerne auf einen Kaffee treffen und über Gott und die Welt sprechen!
+### Kontakt
 
----
-
-## 💬 Sprachen, die ich spreche  
-- Deutsch (Muttersprache)  
-- Englisch (fließend)  
-- Russisch (Grundkenntnise)
-
----
-
-## 🌍 Internetanbieter  
-- **Zuhause**: Deutsche GigaNetz – Highspeed-Internet für mein Homeoffice  
-- **Mobil**: Telekom – zuverlässig unterwegs
-
----
-
-## 📬 Lass uns vernetzen  
-Du möchtest mit mir zusammenarbeiten, hast eine Idee oder willst einfach nur plaudern?  
-→ Schreib mir gerne über **GitHub Issues** oder **Pull Requests**.  
-→ Oder adde mich auf **Discord**: `1fachsolo`
-
----
-
-## 🎶 Musik, die mich inspiriert  
-Wenn ich mal nicht code oder arbeite, höre ich am liebsten:  
-- **Paul Kalkbrenner**  
-- **Linkin Park**  
-- **Armin van Buuren**  
-- **Phil Collins** – die guten Klassiker 😉
-
----
-
-## 🎿 Fun Fact  
-Ich liebe **Skifahren** – es ist für mich der perfekte Ausgleich zur Bildschirmzeit und eine tolle Möglichkeit, die Natur zu genießen.
-Und das am liebsten in Tirol & Südtirol <3
-
----
-
-## 📚 Noch ein Fun Fact  
-Ich bilde mich regelmäßig weiter, besonders im Bereich **Telekommunikation**, und experimentiere gerne mit **Ubiquiti-Hardware** für Heim- und Büronetzwerke.
+Du hast eine Idee, willst zusammenarbeiten oder einfach nur reden?
+Schreib mir über **Issues** oder **Pull Requests** oder auf Discord: `1fachsolo`.
+Wenn du in der Nähe von Heilbronn bist, gehen wir gern einen Kaffee trinken.
